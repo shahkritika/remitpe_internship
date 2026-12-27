@@ -1,0 +1,3 @@
+Merge Conflict Practice File
+Status: Initial version on main
+Notes: Edit this line on TWO different branches, then merge them to practice resolving conflicts.
